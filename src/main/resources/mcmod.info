@@ -1,0 +1,7 @@
+[{
+  "modid": "pvpcombatai",
+  "name": "PvP Combat AI",
+  "description": "Assistente tático local: análise de movimento e recomendações. Não controla o jogador.",
+  "version": "${version}",
+  "mcversion": "1.8.9"
+}]
